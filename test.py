@@ -29,3 +29,7 @@ dual = alt.layer(
 print("Dual:", check_dual_axis(dual.to_dict()))
 print("Single:", check_dual_axis(good.to_dict()))
 dual.save("dual.html")
+
+
+print("Layered bad:", check_truncated_bar(alt.layer(bad).to_dict()))
+print("Layered good:", check_truncated_bar(dual.to_dict()))
